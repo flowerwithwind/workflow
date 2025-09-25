@@ -1,0 +1,23 @@
+server:
+  port: 35005
+  servlet:
+    context-path: /
+  max-http-header-size: 16KB
+
+spring:
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 20MB
+
+file:
+  storage:
+    base-path: ./uploads
+
+logging:
+  level:
+    com.showworkflow: DEBUG
+  file:
+    name: logs/application.log
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
